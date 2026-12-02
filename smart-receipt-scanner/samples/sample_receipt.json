@@ -1,0 +1,23 @@
+{
+  "merchant": "Sample Cafe",
+  "total": 382.0,
+  "condition": "tilt",
+  "items": [
+    {
+      "name": "CHICKEN LAURIAT",
+      "qty": 1,
+      "line_total": 189.0
+    },
+    {
+      "name": "COKE FLOAT",
+      "qty": 2,
+      "line_total": 118.0
+    },
+    {
+      "name": "HALO-HALO",
+      "qty": 1,
+      "line_total": 75.0
+    }
+  ],
+  "text": "SAMPLE CAFE\n123 Katipunan Ave, QC\nVAT REG TIN 000-000-000-000\nDate: 11/30/2026 12:45\nQTY ITEM                  AMOUNT\n1 CHICKEN LAURIAT           189.00\n2 COKE FLOAT                118.00\n1 HALO-HALO                  75.00\nSUBTOTAL                    382.00\nTOTAL                       382.00\nCASH                        500.00\nCHANGE                      118.00\nVATable Sales               341.07\nVAT Amount                   40.93\nTHIS IS NOT AN OFFICIAL RECEIPT"
+}

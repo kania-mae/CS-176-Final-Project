@@ -1,0 +1,143 @@
+{
+  "merchant": "SM SUPERMARKET",
+  "total": 3080.67,
+  "condition": "tilt",
+  "items": [
+    {
+      "name": "SMB Dunkin Stick H",
+      "qty": 1.145,
+      "line_total": 223.28
+    },
+    {
+      "name": "NGE Pinoyolo",
+      "qty": 0.715,
+      "line_total": 369.66
+    },
+    {
+      "name": "NGE Boneless",
+      "qty": 1.07,
+      "line_total": 395.9
+    },
+    {
+      "name": "SMB Crush/Teasby",
+      "qty": 0.32,
+      "line_total": 31.36
+    },
+    {
+      "name": "NGE Liver/Meño",
+      "qty": 0.15,
+      "line_total": 15.6
+    },
+    {
+      "name": "NGE Tomato/Meño",
+      "qty": 0.345,
+      "line_total": 41.4
+    },
+    {
+      "name": "NGE Calamansi",
+      "qty": 0.505,
+      "line_total": 46.46
+    },
+    {
+      "name": "NGE Dine/Ref/Cal",
+      "qty": 0.45,
+      "line_total": 42.3
+    },
+    {
+      "name": "SMDRCKSAL1500g",
+      "qty": 1,
+      "line_total": 16.5
+    },
+    {
+      "name": "RjSmatCrspkRz30",
+      "qty": 1,
+      "line_total": 72.5
+    },
+    {
+      "name": "SQ OldDhd500",
+      "qty": 1,
+      "line_total": 46.25
+    },
+    {
+      "name": "DISHWASHINGCK0080g",
+      "qty": 1,
+      "line_total": 144.5
+    },
+    {
+      "name": "P0rkLiBrdst/Chl",
+      "qty": 2,
+      "line_total": 205.0
+    },
+    {
+      "name": "Jack&JillP0b0y50n",
+      "qty": 1,
+      "line_total": 100.0
+    },
+    {
+      "name": "LuckyMeBt/LaPaz",
+      "qty": 1,
+      "line_total": 89.0
+    },
+    {
+      "name": "BEARDED LM 1L",
+      "qty": 4,
+      "line_total": 474.0
+    },
+    {
+      "name": "UFC(carabaoPks)1L",
+      "qty": 1,
+      "line_total": 278.5
+    },
+    {
+      "name": "JJ Nova Cheddar36g",
+      "qty": 2,
+      "line_total": 39.9
+    },
+    {
+      "name": "Goose Egg 25g",
+      "qty": 2,
+      "line_total": 19.0
+    },
+    {
+      "name": "DISINF PR C REG 608",
+      "qty": 2,
+      "line_total": 39.9
+    },
+    {
+      "name": "Dputi Uwaar 1L",
+      "qty": 1,
+      "line_total": 47.0
+    },
+    {
+      "name": "DishLiquidPytate",
+      "qty": 2,
+      "line_total": 43.0
+    },
+    {
+      "name": "MILO Activo224g",
+      "qty": 1,
+      "line_total": 124.5
+    },
+    {
+      "name": "LM MePancs175g",
+      "qty": 6,
+      "line_total": 145.5
+    },
+    {
+      "name": "DH PizzaSquc1115g",
+      "qty": 1,
+      "line_total": 26.0
+    },
+    {
+      "name": "UFCncr(apc)100g",
+      "qty": 2,
+      "line_total": 39.0
+    },
+    {
+      "name": "DH PinetidBtl150P",
+      "qty": 2,
+      "line_total": 35.5
+    }
+  ],
+  "text": "SM SUPERMARKET\nSUPERMARKET NORTH EDSA\nSUPERVALUE, INC.\nSM City North Ave. Cor. Edsa Santo Cristo\n1105 Quezon City NCR, Second District\nPhilippines\nVAT REG TIN 000-144-976-00006\nSN#0771120242045 MIN#:0027233363135341\nSales Invoice\nST#000013046\nFNP\n\n1.145 X 195.00\n  SMB Dunkin Stick H            223.28\n0.715 X 517.00\n  NGE Pinoyolo                  369.66\n1.070 X 370.00\n  NGE Boneless                  395.90\n0.320 X 98.00\n  SMB Crush/Teasby               31.36\n0.150 X 104.00\n  NGE Liver/Meño                 15.60\n0.345 X 120.00\n  NGE Tomato/Meño                41.40\n0.505 X 92.00\n  NGE Calamansi                  46.46\n0.450 X 94.00\n  NGE Dine/Ref/Cal               42.30\nSMDRCKSAL1500g                   16.50\nRjSmatCrspkRz30                  72.50\nSQ OldDhd500                     46.25\nDISHWASHINGCK0080g              144.50\n2 X 102.50\n  P0rkLiBrdst/Chl               205.00\nJack&JillP0b0y50n               100.00\n  LuckyMeBt/LaPaz                89.00\n4 X 118.50\n  BEARDED LM 1L                 474.00\nUFC(carabaoPks)1L               278.50\n2 X 19.95\n  JJ Nova Cheddar36g             39.90\n2 X 9.50\n  Goose Egg 25g                  19.00\n2 X 19.95\n  DISINF PR C REG 608            39.90\nDputi Uwaar 1L                   47.00\n2 X 21.50\n  DishLiquidPytate               43.00\n  MILO Activo224g               124.50\n6 X 24.25\nLM MePancs175g                  145.50\nDH PizzaSquc1115g                26.00\n2 X 19.50\n  UFCncr(apc)100g                39.00\n2 X 17.75\n  DH PinetidBtl150P              35.50\nSubtotal                      3,151.51\nDiscount                         70.84\nVAT                               0.00\nTotal                         3,080.67\nBDO Credit                    3,080.67\n512571XXXXXX3100\nISSUER NAME: BDO Credit\nISSUER ID: 01\nINVOICE NUMBER: 088999\nAUTH CODE: 924028\nTID: 13300857\nITEMS PURCHASED: 42\nBAGGER ID: 482503328006\nMEMBER ID: xxxxxx4021\nMEMBER NAME: CLXXXXXXXX\nGROSS SALES                   3,151.51\nLess 12% VAT                    136.56\nLess 5% SC                       70.84\nAdd 12% VAT                     136.56\nNET SALES                     3,080.67\nVatable Sales                 1,756.85\nVAT(12%)                        210.81\nVat Exempt Sale               1,182.46\nZero Rated Sale                   0.00\nSC Name: BERNARDO(NI)TERESITA TAN\nSC Address:\nSC TIN:\nOSCA ID#: 0186\nSC Signature:\nPTU No. FP0120-15-116-0496485-00006\nDATE ISSUED: 04/02/2025\nFor exchange, standard provisions on\nconsumer protection & product warranty\napply.\n\n[QR Code]\n\n555301007261120163404820120\n16:34 28/11/26\nR-0000 B-007 C-482503328029\nTHIS SERVES AS YOUR SALES INVOICE."
+}

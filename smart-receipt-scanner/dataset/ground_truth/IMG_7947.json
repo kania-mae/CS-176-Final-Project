@@ -1,0 +1,38 @@
+{
+  "merchant": "SM SUPERMARKET",
+  "total": 1120.88,
+  "condition": "flat",
+  "items": [
+    {
+      "name": "(V)ZonrxCSBtsnsfsh450",
+      "qty": 1,
+      "line_total": 48.00
+    },
+    {
+      "name": "(V)+ BBQMasterPrkRaw10",
+      "qty": 1,
+      "line_total": 199.00
+    },
+    {
+      "name": "(V)+ PF BcolExpress500",
+      "qty": 1,
+      "line_total": 299.00
+    },
+    {
+      "name": "(V)+ SMBHotckmX200",
+      "qty": 2,
+      "line_total": 57.00
+    },
+    {
+      "name": "(V)+ CdoPremiumwrkts",
+      "qty": 1,
+      "line_total": 188.00
+    },
+    {
+      "name": "(V)+ CDOChcknFlltky",
+      "qty": 1,
+      "line_total": 380.00
+    }
+  ],
+  "text": "SM SUPERMARKET\nSUPERMARKET NORTH EDSA\nSUPERVALUE, INC.\nSM City North Ave. Cor. Edsa Santo Cristo\n1105 Quezon City NCR, Second District\nPhilippines\nVAT-REG TIN 000-144-976-00006\nSN#:A-0073(2)202412071\nMIN#:26102013034052248\nSales Invoice\nSI#0000000103\nPHP\n\n(V)ZonrxCSBtsnsfsh450           48.00\n(V)+ BBQMasterPrkRaw10         199.00\n(V)+ PF BcolExpress500         299.00\n2 X 28.50\n(V)+ SMBHotckmX200              57.00\n(V)+ CdoPremiumwrkts           188.00\n(V)+ CDOChcknFlltky            380.00\nSubtotal                     1,171.00\nDiscount                       -50.12\nVAT                              0.00\nTotal                        1,120.88\nBDO Credit                   1,120.88\n512571XXXXXX3100\nISSUER NAME: BDO Credit\nISSUER ID: 01\nINVOICE NUMBER: 045727\nAUTH CODE: 211226\nTID: 13300870\nITEMS PURCHASED: 7\nMEMBER ID: xxxxxx4821\nMEMBER NAME: CLA**********\nGROSS SALES                  1,171.00\nLess 12% VAT                   120.32\nLess 5% SC                      50.12\nAdd 12% VAT                    120.32\nNET SALES                    1,120.88\nVatable Sales                1,045.54\nVAT(12%)                       125.46\nVat Exempt Sale                  0.00\nZero Rated Sale                  0.00\nSC Name: TERESITA TAN BERNARDINO\nSC Address: ------------------------\nSC TIN: ----------------------------\nOSCA ID#: 0186\nSC Signature: ______________________\nPTU No. FP102026-116-0648856-00006\nDATE ISSUED: 10/28/2026\nFor exchange, standard provisions on\nconsumer protection & product warranty\napply.\n\n[QR Code]\n\n555201027261125185011100095\n18:50    11/25/26\nA:0006 B:027 C:4823503555824"
+}

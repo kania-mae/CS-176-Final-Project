@@ -1,0 +1,23 @@
+{
+  "merchant": "RNH FOOD CENTER INC.",
+  "total": 298.57,
+  "condition": "flat",
+  "items": [
+    {
+      "name": "CSFC LRT",
+      "qty": 2,
+      "line_total": 418.00
+    },
+    {
+      "name": "WITH UTENSIL",
+      "qty": 2,
+      "line_total": 0.00
+    },
+    {
+      "name": "WITH TISSUE",
+      "qty": 2,
+      "line_total": 0.00
+    }
+  ],
+  "text": "RNH FOOD CENTER INC.\nOwned by RNH FOOD CENTER INC.\n206 2nd Flr., SM City North Edsa, Bagong\nPag-asa Quezon City -00002 NCR,\nSecond District\nVAT Reg TIN: 002-538-920-000\nPOS17-SN:41-CHW10\nMIN#22100413522332624\nCK1534\nSales INVOICE\n==================================\n11/27/2026 18:49 VERO SI#17265509\n==================================\n-------TC WINDOW-------\n2 CSFC LRT @209            418.00V\n2 WITH UTENSIL               0.00V\n2 WITH TISSUE                0.00V\n---\n6 Item(s)                  418.00\nSales Senior Citizen       418.00\nLess 12% VAT                44.79\nSales without VAT          373.21\nLess SENIOR DISC            74.64\nTOTAL DUE                  298.57\nMASTERCARD VISA            298.57\nCard No.: ************3100\nApprCode: E90137\n\nVATable Sales                0.00\nVAT-Exempt Sales           373.21\nVAT Zero-Rated Sales         0.00\nVAT Amount                   0.00\n\nSC Name: EDGAR BERNARDINO\nTIN: ______________________\nGovt ID: 1356\nSC Name: BERNARDINO, TERESITA\nGovt ID: 0186\n\nWE LOVE TO HEAR YOU\nScan the QR Code below or\nShare your feedback at\nchowking-ph.welovetohearyou.com\n\n[QR Code]\n\nHave specific question or need assistance\nVisit chowking.ph/contact-us\n\nTHANK YOU, AND PLEASE COME AGAIN\n\nTable #96\nThis serves as a SALES INVOICE\nANSI Information Systems, Inc.\nTytana St., Manila\nVAT Reg TIN: 000-330-515-00000\nACCREDITATION NO.03000033051500000712638\nDate Issued: 04/16/2007\nValid Until: 07/31/2025\nPTU# FP102022-038-0348597-00000\nDate Issued: 10/05/2022"
+}

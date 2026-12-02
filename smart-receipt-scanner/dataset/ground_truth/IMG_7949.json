@@ -1,0 +1,43 @@
+{
+  "merchant": "SM HYPERMARKET",
+  "total": 916.63,
+  "condition": "flat",
+  "items": [
+    {
+      "name": "(V)CARONIAPREGR0ASRID",
+      "qty": 1,
+      "line_total": 50.00
+    },
+    {
+      "name": "(V)CARONIAPREPR0ASARI",
+      "qty": 1,
+      "line_total": 52.00
+    },
+    {
+      "name": "(V) MAYA HOTCK NX 50",
+      "qty": 1,
+      "line_total": 69.50
+    },
+    {
+      "name": "(V) U1fdSbrwntx500",
+      "qty": 1,
+      "line_total": 199.50
+    },
+    {
+      "name": "(E)+ MLogbYiasMas1k",
+      "qty": 1,
+      "line_total": 83.00
+    },
+    {
+      "name": "(V)+ LC ChsTrianglPin",
+      "qty": 2,
+      "line_total": 240.00
+    },
+    {
+      "name": "(V)KntLnesbrssPnut",
+      "qty": 1,
+      "line_total": 249.50
+    }
+  ],
+  "text": "SM HYPERMARKET\nSM HYPERMARKET CONGRESSIONAL\nSUPER SHOPPING MARKET, INC.\nSM Hypermarket SM Center Congressional\nCongressional Avenue Extension Baloy Toro\n1106 Quezon City NCR, Second District\nPhilippines\nVAT-REG TIN 209-609-185-00045\nSN#:A-0073202506115 MIN#:2611031313558918\nSales Invoice\nSI#0000001337\nPHP\n\n(V)CARONIAPREGR0ASRID        50.00\n(V)CARONIAPREPR0ASARI        52.00\n(V) MAYA HOTCK NX 50         69.50\n(V) U1fdSbrwntx500           199.50\n(E)+ MLogbYiasMas1k          83.00\n2 X 120.00\n(V)+ LC ChsTrianglPin        240.00\n(V)KntLnesbrssPnut           249.50\nSubtotal                    943.50\nDiscount                    -26.87\nVAT                          0.00\nTotal                       916.63\nBDO Credit                  916.63\n512571XXXXXX3100\nISSUER NAME: BDO Credit\nISSUER ID: 01\nINVOICE NUMBER: 000675\nAUTH CODE: 360997\nTID: 10010014\nITEMS PURCHASED: 8\nGROSS SALES                 943.50\nLess 12% VAT                 54.54\nLess 5% SC                   26.87\nAdd 12% VAT                  54.54\nNET SALES                   916.63\nVatable Sales               760.30\nVAT(12%)                     92.20\nVat Exempt Sale              83.00\nZero Rated Sale               0.00\nSC Name: BERNARDINO, TERESITA\nTAN122000004401860215640312\nSC Address: ------------------------\nSC TIN: ----------------------------\nOSCA ID#:\n122000004401860256403122106073103120015003\n68805077\nSC Signature: ______________________\nPTU No. FP112026-116-0052430-00045\nDATE ISSUED: 11/05/2026\nFor exchange, standard provisions on\nconsumer protection & product warranty\napply.\n\n[QR Code]\n\n55521600426120111810363000084\n18:10  12/01/26\nA:1758 B:004 C:4823503557694"
+}

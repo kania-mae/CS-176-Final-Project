@@ -1,0 +1,23 @@
+{
+  "merchant": "PA NORD FOOD VENTURES INC",
+  "total": 4205.14,
+  "condition": "tilt",
+  "items": [
+    {
+      "name": "WE/HOL 1338",
+      "qty": 1,
+      "line_total": 1338.00
+    },
+    {
+      "name": "WE/HOL 1338",
+      "qty": 3,
+      "line_total": 4014.00
+    },
+    {
+      "name": "WE/HOL 1338",
+      "qty": 1,
+      "line_total": 1338.00
+    }
+  ],
+  "text": "PA NORD FOOD VENTURES INC\nOWNED BY : PA NORD FOOD VENTURES INC.\nVAT REG TIN: 009-629-538-000\nMIN: 20121613463230665\nSERIAL NO: EP414A301120006\n4/F THE BLOCK SM CITY NORTH EDSA BAGO\nBANTAY Quezon City Metro Manila\nINVOICE\nTABLE:105                   PAX:5\nSI#:0332389                TRANS#:0332389\nTIME:2026-11-16 21:14:53  TERMINAL:42231421\nCASHIER:Jencee Garcia     ORDER#:00358823\n--------------------------------------------------\nDESCRIPTION                        AMOUNT\nWE/HOL 1338\n1 x 1338.00                       1338.00\nWE/HOL 1338\n3 x 1338.00                       4014.00\nWE/HOL 1338\n1 x 1338.00                       1338.00\n--------------------------------------------------\nGROSS SALES                       6690.00\nBIRTHDAY PROMO                   -1338.00\n--------------------------------------------------\nSUB TOTAL                         5352.00\nSENIOR DISC.                      -716.79\nVAT DEDUCTION                     -430.07\n--------------------------------------------------\nAMOUNT DUE                        4205.14\n--------------------------------------------------\nBDO CREDIT CARD\nLAST CARD 4 DIGIT:6484            4205.14\nCard No. 6********5709\n--------------------------------------------------\nVATABLE SALE                      1194.64\nVAT AMOUNT                         143.36\nOTHER TAX                            0.00\nVAT EXEMPT SALES                  2867.14\nZERO RATED SALES                     0.00\n--------------------------------------------------\nCUSTOMER INFORMATION\nNAME ________________________________________\nADDRESS _____________________________________\nTIN _________________________________________\n\nSenior ID 0186\nNAME:      BERNARDO TERESITA\nSignature :        19(?)71\n\nSenior ID 5633\nNAME:      NAVERA FE\nSignature :        1338 / 293.71\n\nSenior ID 0463\nNAME:      KABUHAT DIANA\nSignature :        \n\nCustomer Signature ___________________________\nNELSOFT SYSTEMS INC.\nUNIT 8C BF MARC 2000 TOWER 1973 TAFT AVE COR\nSAN ANDRES ST BGY 703 ZONE 73 MALATE MANILA\nSUPPLIER TIN: 009256807-000\nACC NO: 0330092568072018040904\nDATE ACC: 12/28/2018\nPERMIT NO: FP122020-038-0276582-00000\nDATE ISSUED: 12/18/2020\nTHIS SERVES AS SALES INVOICE\nTHIS INVOICE/RECEIPT SHALL BE VALID FOR\nFIVE (5) YEARS FROM THE DATE OF THE\nPERMIT TO USE"
+}

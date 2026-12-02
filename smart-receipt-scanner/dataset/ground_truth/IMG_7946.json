@@ -1,0 +1,28 @@
+{
+  "merchant": "ALFAMART TRADING PHILIPPINES, INC.",
+  "total": 474.81,
+  "condition": "flat",
+  "items": [
+    {
+      "name": "M3Y WHOLE W-BRD 600G",
+      "qty": 1,
+      "line_total": 82.00
+    },
+    {
+      "name": "SMB CHICKN PATTY 5PCS",
+      "qty": 1,
+      "line_total": 164.00
+    },
+    {
+      "name": "CDO FTYTYLONGNS 240G",
+      "qty": 1,
+      "line_total": 103.00
+    },
+    {
+      "name": "CDO YP ICNO FLT 450",
+      "qty": 1,
+      "line_total": 172.00
+    }
+  ],
+  "text": "ALFAMART TRADING PHILIPPINES, INC.\nATP GRASS RESIDENCES\nALFAMART NUEVA ECIJA ST COR CRISTO QC\nVAT-REG TIN 008-685-624-01175\nMIN 26060511502944036\nSN# XTN40628\nSALES INVOICE NO. : 105629\n1*82.000\nM3Y WHOLE W-BRD 600G          82.00\n  Promo Discount              -5.00\n1*164.000\nSMB CHICKN PATTY 5PCS        164.00\n1*103.000\nCDO FTYTYLONGNS 240G         103.00\n  Promo Discount             -10.00\n1*172.000\nCDO YP ICNO FLT 450          172.00\n  Promo Discount              -9.00\n  SUBTOTAL                   497.00\n  Less 12% VAT                53.24\n  Less 5% SC                  22.19\n  Add 12% VAT                 53.24\n  TOTAL                      474.81\nMAYA CREDIT - EFT             474.81\n\nGC Balance                     0.00\n  ITEM/S PURCHASED : 4\n  TOTAL SC DISC : 22.19\n\nVatable Sale                 421.57\nVAT (12%)                     53.24\nVat Exempt Sale                0.00\nZero Rated Sale                0.00\n\nSC Name      : teresita bernardino\nSC Code      : 00440186\nBalance per Booklet : 2500\nSignature    :\n\nALFAMART TRADING PHILIPPINES, INC.\nAlfamart Center Blk 1 Lot 3,4 &5 DJP\nSEZ Brgy. Magsaysay Silang Cavite\nVAT-REG TIN# 008-685-624-00000\nACCREDITN # 116-008685624-202604-2945\nDateIssued 06/04/2026\nBIR PERMIT # FP062026-116-0612573-01175\nDateIssued 06/08/2026\nFor exchange, std provisions on consumer\nprotection & product warranty will apply\n23-11-2026 18:16\nA:5550 B:01 D:120823\nC:50088867 Krys"
+}

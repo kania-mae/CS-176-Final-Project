@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=8.0
+
+# Optional engines for the fallback / baseline comparison
+easyocr>=1.7          # fallback engine (pulls in PyTorch, ~1 GB)
+pytesseract>=0.3      # baseline engine; also needs the binary: brew install tesseract
+opencv-python-headless>=4.10   # only if you do NOT install paddleocr

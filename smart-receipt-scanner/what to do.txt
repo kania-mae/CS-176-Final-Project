@@ -1,0 +1,40 @@
+I'll put the script in a shareable doc so you can both read from it. I'll then answer the readiness and demo questions against the spec.
+
+Outline is up; now filling the pre-flight checklist.
+
+Outline is open. Now filling the pre-flight checklist.
+
+Now the spoken script for the first four and a half minutes.
+
+Now the live demo, click by click.
+
+Now the results, limits and wrap-up.
+
+Last section: the fallback lines for when something breaks.
+
+**Mostly ready, with a few things still to do.** The script is in [Smart Receipt Scanner: Demo Script](https://claude.ai/artifact/WHA81zmXQkfEstHezEiann). Read it over, edit inline, or comment. I haven't run your app myself, so everything below rests on your numbers and code, not on a live test.
+
+## Readiness against the spec
+
+| Requirement | Status |
+|---|---|
+| Proposal | Done. |
+| App with a CV model (OCR) | Done and running locally. |
+| Model integration and documentation | Done. The architecture is documented, "no training" is stated, and the metrics are in the README. |
+| UI with input and output | Done (upload/webcam in, annotated output, edit table, split bill). |
+| README | Done once you fill the one `TODO` (the PaddleOCR version). |
+| Evaluation | Done: 15 real receipts, 4 configs, 2 engines. |
+| Presentation | The script is ready; you still need to rehearse it. |
+
+**Gaps to fix before you present:**
+1. **SROIE and CORD:** your proposal promised samples from both, and your evaluation doesn't use them. The script says you used only your own receipts and calls the public sets future work. I left a comment in the doc asking you to confirm that. Edit the line if you did use them. A grader reading the proposal may ask.
+2. **EasyOCR:** the proposal lists it as the fallback, and you never evaluated it. It can stay a fallback, but don't claim results for it.
+3. **Accuracy is modest** (9 of 15 exact totals at best). The script presents that as a finding, not a failure.
+
+## How to run the demo
+1. **Before you start:** run the pre-flight checklist at the top of the doc. The key items are cached models and two receipts you've tested.
+2. **Setup:** Bernadette drives the app. Anika narrates the first three demo steps. Bernadette narrates the rest.
+3. **Flow:** upload a clean receipt, run OCR, show the parsed items, switch to a flagged receipt and fix a row, show reconciliation, then send to Split Bill and save.
+4. **Rehearse twice**, once with the Wi-Fi off, and time it. The script is built for 10 minutes.
+
+I wrote the script to match the app as I read it in your code. If a button label or the layout differs on your machine, change those lines.

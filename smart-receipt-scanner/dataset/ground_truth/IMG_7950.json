@@ -1,0 +1,18 @@
+{
+  "merchant": "HOPIA KING NORTH EDSA",
+  "total": 70.55,
+  "condition": "flat",
+  "items": [
+    {
+      "name": "BAG POUCH NO 25 XLARGE",
+      "qty": 1,
+      "line_total": 0.00
+    },
+    {
+      "name": "JUMBO CREAM BREAD",
+      "qty": 1,
+      "line_total": 85.00
+    }
+  ],
+  "text": "UBEPOSv1.0                     11/28/2026\n                  Sales\n          HOPIA KING NORTH EDSA\n\nTIN : 165-703-607-016\nAccreditation # 03016570380700040325947\nSerial # 2023UL-010\nK-122(CC) SM CITY NORTH EDSA\nBRGY. STO CRISTO BAGO BANTAY\nQUEZON CITY\nPermit # FP032023-038-0374948-00016\nM.I.N. 23031112170067821\n\nServed By ERNICA PAMULAGAN\n\nO.R. Number    Date           Time\n411022         11/28/2026     18:52\nItem Description              Ext.\n\nBAG POUCH NO 25 XLARGE\n          0.00 x 1          Php0.00\n* JUMBO CREAM BREAD\n          85.00 x 1         Php85.00\n----------------------------------\n        Subtotal            Php85.00\n        Discount            Php14.45\n        VAT Exempt           Php0.00\n        VAT                  Php7.56\nTotal inc VAT               Php70.55\nNo. of Items ( 2 )\n* Indicates taxable item\n----------------------------------\nPayment Details:\n  Cash                     Php100.00\nChange:\n  Cash                      Php29.45\n----------------------------------\nBERNARDINO, TERESITA TAN|122000004401860\n2|5|640312|F|0+|1210607|310312|001|50036\n8885|Z+mOcaD77c4KqvtRV++qr6E+8bBWDP9W4Mn\nnEn\n\n(duplicate copy, printed 11/28/2026)\n\n* PLEASE REFRIGERATE ALL ENG BEE TIN\n. PRODUCTS. NO PRESERVATIVES ADDED.*"
+}
