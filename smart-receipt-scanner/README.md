@@ -1,6 +1,6 @@
 # Smart Receipt Scanner
 
-**CS 176 Final Project · Group 5** — Bernadette Tan Bernardino · Anika Mae Padilla
+**CS 176 Final Project · Group 6** — Bernadette Tan Bernardino · Anika Mae Padilla
 
 A Streamlit app that turns a photo of a Philippine receipt into structured, editable expense data, checks that the
 numbers add up, and splits the bill among friends. Unreliable fields are **flagged for review instead of silently
